@@ -12,7 +12,7 @@ Just open the Xcode project inside the `Remote-SPM` directory.
 Just open the Xcode project inside the `Local-SPM` directory. NOTE: YOU MUST have the local version of the framework exported (via `fastlane prepare_frameowrk_locally`) to your desktop as `local-framework`
 
 ### To run with CocoaPods
-Open the Xcode workspace file in the `CocoaPods` directory.
+From `chat-v2-sample/CocoaPods`, run `pod install` (resolves `KustomerChat` from `kustomer/kustomer-ios` git tag — not CocoaPods Trunk). Then open the Xcode workspace in that directory.
 
 ## Running the Sample App
 

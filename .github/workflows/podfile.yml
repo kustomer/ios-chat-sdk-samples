@@ -1,9 +1,16 @@
 name: "Validate Podfile"
 
+# Smoke-tests the CocoaPods sample against the git distributor
+# (kustomer/kustomer-ios), not CocoaPods Trunk. Trunk is read-only since
+# 2026-12-02 and does not host KustomerChat 27.0.0+.
+
 on:
   pull_request:
     branches: [ "main" ]
     types: [opened, synchronize]
+    paths:
+      - "chat-v2-sample/CocoaPods/Podfile"
+      - ".github/workflows/podfile.yml"
 
 jobs:
   validate:
@@ -18,8 +25,7 @@ jobs:
       run: |
         ruby -c Podfile
 
-    - name: Validate pod install
+    - name: Validate pod install (git source)
       working-directory: chat-v2-sample/CocoaPods
       run: |
         pod install --repo-update
-
