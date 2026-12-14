@@ -6,8 +6,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/kustomer/kustomer-ios-spm",
       "state" : {
-        "revision" : "457c06d466a38e65a482e5e40b233494e4b8439c",
-        "version" : "8.3.9"
+        "revision" : "c490007130ad36944189ea9fe6453896a03c4049",
+        "version" : "27.0.0"
       }
     }
   ],
