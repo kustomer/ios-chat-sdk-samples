@@ -6,7 +6,10 @@ target 'swift-chat-v2-sample' do
   use_frameworks!
 
   # Pods for swift-chat-v2-sample
-  pod 'KustomerChat', '~> 27.0.0'
+  # CocoaPods Trunk became read-only on 2026-12-02 and no longer accepts new
+  # podspecs, so KustomerChat 27.0.0 is not on trunk. Stay on the last trunk
+  # release (8.3.9) for this sample. Prefer Remote-SPM for 27.x+.
+  pod 'KustomerChat', '~> 8.3.9'
 end
 
 post_install do |installer|
