@@ -9,10 +9,10 @@ target 'swift-chat-v2-sample' do
   # CocoaPods Trunk is read-only (since 2026-12-02) and does not host 27.0.0+.
   # Resolve from the CocoaPods git distributor (kustomer-ios), not Trunk and not
   # kustomer-ios-spm (SPM-only — no podspec). Pin the verified tag tip commit so a
-  # moved tag cannot change what pod install resolves (tag 27.0.0 → this SHA).
+  # moved tag cannot change what pod install resolves (tag 27.0.1 → this SHA).
   pod 'KustomerChat',
       :git => 'https://github.com/kustomer/kustomer-ios.git',
-      :commit => '62cdbbcbf1c39f3397edfb1b91ce2ed3b237a980'
+      :commit => '596ce1ab18711b5c15092c849cb98bce2019d01f'
 end
 
 post_install do |installer|
