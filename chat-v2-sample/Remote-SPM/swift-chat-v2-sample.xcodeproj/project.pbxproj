@@ -398,7 +398,7 @@
 			repositoryURL = "https://github.com/kustomer/kustomer-ios-spm";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 27.0.1;
+				minimumVersion = 27.0.2;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */
